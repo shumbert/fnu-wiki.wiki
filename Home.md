@@ -1,4 +1,3 @@
-Welcome to the Fnu wiki!!
-
 # Photography
+- [darktable](photography-darktable)
 - [exposure](photography-exposure)
