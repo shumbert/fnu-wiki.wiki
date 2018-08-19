@@ -1,1 +1,2 @@
-Welcome to the fnu-wiki wiki!
+## Photography
+- [exposure](photography-exposure)
