@@ -1,5 +1,36 @@
 # Tutorials
 - https://www.youtube.com/watch?v=1IiwfHY0ls0&list=PLmvlUro_Up1NBX7VK8UUuyWo1B468zEA0
 
-# Light table
-- press z to see the image full screen
+# Shortcuts
+- press z to see the image full screen (works in both light table and dark room)
+
+# Dark room modules
+**Note:** You can use more than one instance of a module.
+
+## crop and rotate
+
+## exposure
+- if no pixels in the higher end of the histogram you can increase exposure
+- if no pixels in the lower end of the histogram you can increase black
+- toggle the over/under exposed indicator
+
+## white balance
+- if white or grey area use the spot white balance (select an area for white balance)
+
+## local contrast
+- use a drawn mask to apply it on select parts of the image only
+- to select a path, left-click on various points to draw the path then right-click to finish it
+- use the mouse wheel to resize the path
+- you can use more than one shape for the drawn mask
+
+## denoise (profiled)
+
+## velvia
+- to make colors brighter
+- adjust strength and mid-tone bias
+
+## color correction
+- same as above
+
+## vignetting
+- apply a dark mask on the border of the image to put more focus on the subject
