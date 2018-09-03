@@ -4,18 +4,39 @@
 # Shortcuts
 - press z to see the image full screen (works in both light table and dark room)
 
+# Image processing workflow
+## Workflow 1
+- crop and rotate
+- exposure
+- white balance
+- local contrast
+- denoise (profiled)
+- velvia or color correction
+- vignetting
+
 # Dark room modules
 **Note:** You can use more than one instance of a module.
 
+## color correction
+- to make colors brighter
+
 ## crop and rotate
+
+## denoise (profiled)
+- use multiple instances
+- instance 0:
+  - mode: wavelets
+  - blend: uniformity
+  - blend mode: color
+- instance 1:
+  - mode: non-local means
+  - blend: uniformity
+  - blend mode: lightness
 
 ## exposure
 - if no pixels in the higher end of the histogram you can increase exposure
 - if no pixels in the lower end of the histogram you can increase black
 - toggle the over/under exposed indicator
-
-## white balance
-- if white or grey area use the spot white balance (select an area for white balance)
 
 ## local contrast
 - use a drawn mask to apply it on select parts of the image only
@@ -23,14 +44,13 @@
 - use the mouse wheel to resize the path
 - you can use more than one shape for the drawn mask
 
-## denoise (profiled)
-
 ## velvia
 - to make colors brighter
 - adjust strength and mid-tone bias
 
-## color correction
-- same as above
-
 ## vignetting
 - apply a dark mask on the border of the image to put more focus on the subject
+
+## white balance
+- if white or grey area use the spot white balance (select an area for white balance)
+
