@@ -1,5 +1,5 @@
 # Tutorials
-- https://www.youtube.com/watch?v=1IiwfHY0ls0&list=PLmvlUro_Up1NBX7VK8UUuyWo1B468zEA0
+- [Robert Hutton Darktable youtube playlist](https://www.youtube.com/playlist?list=PLmvlUro_Up1NBX7VK8UUuyWo1B468zEA0)
 
 # Shortcuts
 - press z to see the image full screen (works in both light table and dark room)
