@@ -22,6 +22,9 @@
 
 ## crop and rotate
 
+## denoise (non local means)
+- play around with luma and chroma settings
+
 ## denoise (profiled)
 - use multiple instances
 - instance 0:
@@ -33,6 +36,9 @@
   - blend: uniformity
   - blend mode: lightness
 
+## equalizer
+- complex tool, but has some presets for denoising
+
 ## exposure
 - if no pixels in the higher end of the histogram you can increase exposure
 - if no pixels in the lower end of the histogram you can increase black
@@ -43,6 +49,9 @@
 - to select a path, left-click on various points to draw the path then right-click to finish it
 - use the mouse wheel to resize the path
 - you can use more than one shape for the drawn mask
+
+## sharpen
+- sharpening will increase the noise, bump up the threshold parameter to avoid that
 
 ## velvia
 - to make colors brighter
