@@ -38,6 +38,9 @@
 
 ## equalizer
 - complex tool, but has some presets for denoising
+- use clarity preset to sharpen a subject and make it pop
+  - combine with a blend mask
+  - use the mix setting to control the strength of the effect
 
 ## exposure
 - if no pixels in the higher end of the histogram you can increase exposure
@@ -49,6 +52,10 @@
 - to select a path, left-click on various points to draw the path then right-click to finish it
 - use the mouse wheel to resize the path
 - you can use more than one shape for the drawn mask
+
+## lowpass
+- to blur out the picture, for instance blur out the background to make the subject more poppy
+- use the radius setting to control the strength of the effect
 
 ## sharpen
 - sharpening will increase the noise, bump up the threshold parameter to avoid that
