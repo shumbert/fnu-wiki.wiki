@@ -20,7 +20,14 @@
 ## color correction
 - to make colors brighter
 
+## color zones
+- highly versatile module to modify colors in the image
+- you can work on lightness, saturation and hue
+
 ## crop and rotate
+- keystone: correct perspective distortions in your image
+  - type of correction can be vertical or horizontal
+  - two straight adjustment lines appear, lines them up with features in the picture then press OK
 
 ## denoise (non local means)
 - play around with luma and chroma settings
@@ -59,6 +66,9 @@
 
 ## sharpen
 - sharpening will increase the noise, bump up the threshold parameter to avoid that
+
+## tone curve
+- pull up the curve to make colors richer
 
 ## velvia
 - to make colors brighter
