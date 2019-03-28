@@ -48,6 +48,7 @@
 - use clarity preset to sharpen a subject and make it pop
   - combine with a blend mask
   - use the mix setting to control the strength of the effect
+- pull up the chroma to increase contrast
 
 ## exposure
 - if no pixels in the higher end of the histogram you can increase exposure
