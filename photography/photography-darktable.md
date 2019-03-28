@@ -52,6 +52,7 @@
 ## exposure
 - if no pixels in the higher end of the histogram you can increase exposure
 - if no pixels in the lower end of the histogram you can increase black
+  - increase black to get richer colors
 - toggle the over/under exposed indicator
 
 ## local contrast
