@@ -4,6 +4,9 @@
 # Gaming
 - [switch](gaming-switch)
 
+# Mandarin
+- [mandarin](mandarin-switch)
+
 # Photography
 - [camera](photography-camera)
 - [composition](photography-composition)
