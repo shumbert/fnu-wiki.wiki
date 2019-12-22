@@ -5,7 +5,7 @@
 - [switch](gaming-switch)
 
 # Mandarin
-- [mandarin](mandarin-switch)
+- [mandarin](mandarin-links)
 
 # Photography
 - [camera](photography-camera)
