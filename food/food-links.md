@@ -3,3 +3,8 @@
 - [Preparacion Cebiche](https://www.restaurantemasato.es/preparacion-cebiche/)
 - [Ragù, a Meat Sauce Done Right](https://www.nytimes.com/2015/10/07/dining/ragu-meat-sauce-recipe-video.html)
 - [Dan Dan Noodles – A Spicy Sichuan Noodle Dish](https://thewoksoflife.com/dan-dan-noodles/)
+
+# Gordon Ramsay recipes
+- [Beef Empanada](https://www.gordonramsay.com/gr/recipes/beef-empanadas/)
+- [Spicy chicken shawarma](https://www.gordonramsay.com/gr/recipes/shawarma-spiced-chicken-wraps/)
+- [Jerk chicken](https://www.gordonramsay.com/gr/recipes/jerk-chicken/)
