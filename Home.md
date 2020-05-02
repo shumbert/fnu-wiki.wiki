@@ -9,6 +9,7 @@
 
 # Photography
 - [camera](photography-camera)
+- [capture one](photography-captureone)
 - [composition](photography-composition)
 - [darktable](photography-darktable)
 - [exposure](photography-exposure)
