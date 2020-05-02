@@ -1,30 +1,26 @@
-Viewer
-Multi-view
-Primary view
+# Browser
+- Click on a single thumbnail, press the Shift key, then click on another thumbnail. All the thumbnails in between will also be selected.
+- Click on a single thumbnail, press Cmd on macOS or Ctrl on Windows and click on another thumbnail. Only the selected thumbnails will be displayed in the Viewer.
+- To deselect the active thumbnails, simply click between them in the Browser or press Ctrl+Shift+A on Windows. 
+- When you have more than one image in the Viewer, you can zoom all images simultaneously by holding down the Shift key and dragging the zoom slider (in the top-right corner of the Viewer) or by scrolling the mouse wheel.
+- You have three different thumbnail view options in Browser to suit your personal preferences:
+  - Filmstrip
+  - Grid View
+  - List View
+- An icon in the bottom-right corner will appear as soon as any image adjustments are applied. All the adjustments are listed within the Adjustments Clipboard.
 
-Click on a single thumbnail, press the Shift key, then click on another thumbnail. All the thumbnails in between will also be selected.
-Click on a single thumbnail, press Cmd on macOS or Ctrl on Windows and click on another thumbnail. Only the selected thumbnails will be displayed in the Viewer.
+# Shortcuts
+| Action | Key |
+|---|---|
+| Viewer on/off | G |
+| Browser on/off | Ctrl+B |
 
-To deselect the active thumbnails, simply click between them in the Browser. Alternatively, go to Select -> Deselect All or press Shift-Cmd-A on macOS or Ctrl+Shift+A on Windows. 
 
-When you have more than one image in the Viewer, you can zoom all images simultaneously by holding down the Shift key and dragging the zoom slider (in the top-right corner of the Viewer) or by scrolling the mouse wheel.
 
-You have three different thumbnail view options in Browser to suit your personal preferences:
 
-    Filmstrip
-    Grid View
-    List View
 
-Viewer on/off G
-Browser on/off Ctrl+B
 
-You have three different thumbnail view options in Browser to suit your personal preferences:
 
-    Filmstrip
-    Grid View
-    List View
-
-Browser: An icon in the bottom-right corner will appear as soon as any image adjustments are applied. All the adjustments are listed within the Adjustments Clipboard.
 
 Workspace layouts
 
