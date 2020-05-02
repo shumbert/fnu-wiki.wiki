@@ -9,42 +9,39 @@
   - List View
 - An icon in the bottom-right corner will appear as soon as any image adjustments are applied. All the adjustments are listed within the Adjustments Clipboard.
 
-# Shortcuts
-| Action | Key |
-|---|---|
-| Viewer on/off | G |
-| Browser on/off | Ctrl+B |
-
-
-
-
-
-
-
-
-Workspace layouts
-
-Loupe tool P
-An icon in the bottom-right corner will appear as soon as any image adjustments are applied. All the adjustments are listed within the Adjustments Clipboard.
-
-Zooming in/out
+# Viewer
+## Zooming in/out
 1. Zoom-In cursor tool Z (click to zoom in, Alt-click to zoom out)
 2. Select Pan tool H, double-click for 100% magnification, double-click again to fit image to screen
 3. Scroll mouse wheel
 4. Ctrl++ and Ctrl+-
 5. zoom slider
 
-You can switch to Pan tool from another cursor tool by holding the spacebar down
+# Shortcuts
+| Action | Key |
+|---|---|
+| Viewer on/off | G |
+| Browser on/off | Ctrl+B |
+| Loupe tool | P |
+| Focus mask | Q |
 
-Located in the Details tool tab, the Navigator tool displays a thumbnail of the selected image along with a white rectangular frame that depicts the current zoom level in the main Viewer. You can use this frame as an aid to navigation when using high magnification in the Viewer. 
-When using the Pan cursor (hand icon) tool, a more convenient option is to open a Navigator window directly over the image in the Viewer. Simply Ctrl/Right-click the image in the Viewer. A fully-functional Navigator tool will be displayed.
-
-Focus mask Q
-
+# Tools
 Tool tabs:
 - can be added/removed
 - can be customized
 - Tool tabs - Add tool: Ctrl-click/Right-click (Mac/Windows) anywhere in the toolbar or selected tool tab and select Add Tool -> Focus from the menu.
+
+## Pan
+You can switch to Pan tool from another cursor tool by holding the spacebar down.
+
+## Navigator
+Located in the Details tool tab, the Navigator tool displays a thumbnail of the selected image along with a white rectangular frame that depicts the current zoom level in the main Viewer. You can use this frame as an aid to navigation when using high magnification in the Viewer. 
+
+When using the Pan cursor (hand icon) tool, a more convenient option is to open a Navigator window directly over the image in the Viewer. Simply Ctrl/Right-click the image in the Viewer. A fully-functional Navigator tool will be displayed.
+
+
+
+
 
 The Clarity tool can help reduce haze or (a negative value) create a softening effect that is particularly effective when applied to a portrait image to smooth out skin tones.
 
