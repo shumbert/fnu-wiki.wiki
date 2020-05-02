@@ -17,6 +17,22 @@
 4. Ctrl++ and Ctrl+-
 5. zoom slider
 
+# Color spaces
+Capture One works in a very large color space, similar to that captured by camera sensors. A large color space ensures that little clipping of the color data can occur. Clipping is the loss of image information in a region of an image. Clipping appears when one or more color values are larger than the histogram (color space of the output file).
+At the end of the workflow, the RAW data has to be processed to pixel-based image files, in defined color spaces. These spaces are smaller than the internal color space used by Capture One. When processing, some color data will be discarded. That is why it is crucial to perform color corrections and optimizations before processing images in a smaller color space.
+
+Image data is converted to the industry-standard spaces such as Adobe RGB or sRGB during the processing stage by the means of ICC profiles.
+
+Images that are intended to be published on web sites should always be processed into the sRGB color space as few web-browsers are capable of color management and the subtleties of images will not only be lost but can also be incorrectly displayed. Images processed in larger color spaces like Adobe RGB will be displayed with less color (especially green) and those are often slightly too dark when shown in browsers that support only sRGB.
+
+Images for print should be output to suit the requirements of the client or lab. Adobe RGB is a large color space that is capable of expressing a wider gamut of colors than sRGB. Adobe RGB is the preferred choice for images that are likely to receive extensive processing or retouching.
+
+Capture One Pro allows you to proof color space profiles, including CMYK, for output prior to being processed. Alternatively, as Capture One displays the image in the Viewer using the ICC profile that’s selected in the highlighted Process Recipe, you can use a recipe to display the color space permanently. Note, a permanent color space profile seen in the Viewer may produce different colors than the actual output image.
+
+- Select View -> Proof Profile and select the desired profile from the list.
+- Perform final corrections before processing by using a recipe with the desired profile.
+- Alternatively, select the desired ICC profile in a Process Recipe for the permanent display in the Viewer.
+
 # Shortcuts
 | Action | Key |
 |---|---|
@@ -39,26 +55,8 @@ Located in the Details tool tab, the Navigator tool displays a thumbnail of the 
 
 When using the Pan cursor (hand icon) tool, a more convenient option is to open a Navigator window directly over the image in the Viewer. Simply Ctrl/Right-click the image in the Viewer. A fully-functional Navigator tool will be displayed.
 
-
-
-
-
+# Clarity Tool
 The Clarity tool can help reduce haze or (a negative value) create a softening effect that is particularly effective when applied to a portrait image to smooth out skin tones.
-
-Capture One works in a very large color space, similar to that captured by camera sensors. A large color space ensures that little clipping of the color data can occur. Clipping is the loss of image information in a region of an image. Clipping appears when one or more color values are larger than the histogram (color space of the output file).
-At the end of the workflow, the RAW data has to be processed to pixel-based image files, in defined color spaces. These spaces are smaller than the internal color space used by Capture One. When processing, some color data will be discarded. That is why it is crucial to perform color corrections and optimizations before processing images in a smaller color space.
-
-Image data is converted to the industry-standard spaces such as Adobe RGB or sRGB during the processing stage by the means of ICC profiles.
-
-Images that are intended to be published on web sites should always be processed into the sRGB color space as few web-browsers are capable of color management and the subtleties of images will not only be lost but can also be incorrectly displayed. Images processed in larger color spaces like Adobe RGB will be displayed with less color (especially green) and those are often slightly too dark when shown in browsers that support only sRGB.
-
-Images for print should be output to suit the requirements of the client or lab. Adobe RGB is a large color space that is capable of expressing a wider gamut of colors than sRGB. Adobe RGB is the preferred choice for images that are likely to receive extensive processing or retouching.
-
-Capture One Pro allows you to proof color space profiles, including CMYK, for output prior to being processed. Alternatively, as Capture One displays the image in the Viewer using the ICC profile that’s selected in the highlighted Process Recipe, you can use a recipe to display the color space permanently. Note, a permanent color space profile seen in the Viewer may produce different colors than the actual output image.
-
-    Select View -> Proof Profile and select the desired profile from the list.
-    Perform final corrections before processing by using a recipe with the desired profile.
-    Alternatively, select the desired ICC profile in a Process Recipe for the permanent display in the Viewer.
 
 sliders:
 1. Click and drag the slider to the left or right to set a value
