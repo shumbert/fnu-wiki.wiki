@@ -17,6 +17,34 @@
 4. Ctrl++ and Ctrl+-
 5. zoom slider
 
+# Sliders
+1. Click and drag the slider to the left or right to set a value
+2. Place the mouse cursor over a slider and use the scroll wheel function to fine-tune the settings
+3. Click inside the value field next to the slider and type the desired number
+
+# Adjustments
+## Variants
+It is important to ensure that the Edit Selected Variants feature is enabled when you want, for example, to copy adjustments from one image and apply them to other selected images.
+
+When you want to compare an image while adjusting a variant of that image, you must first create a copy and then select that to be displayed in the Viewer. To make a copy before making adjustments, you can either use the Create New Variant or Clone Variant commands. Note that copying variants does not duplicate your source image file.
+
+If you have already made adjustments and want to make incremental changes, use the Clone Variant command. This creates an exact copy of the image, including any adjustments you have already made. When you have made adjustments but you do not have a copy of the original image, use the Create New Variant option instead.
+
+### Compare variant
+- Select the image in the Browser, then choose Image -> Set as Compare Variant. Alternatively, press Shift-Return/Enter (macOS/Windows) or Ctrl-click/Right-click (macOS/Windows) to open the contextual menu and select Set as Compare Variant. The selected image is highlighted with an orange frame and the succeeding image is automatically displayed with it for comparison.
+- Navigate through the other images in the Browser one at a time using the Left, Right, Up or Down, Arrow keys (macOS) or Ctrl+ Left, Right, Up or Down, Arrow keys (Windows), or use the Select Next/Previous (i.e., forward/backward) feature available as an option in the toolbar.
+- To view and compare multiple images, click-and-hold the Shift key while navigating using the Left, Right, Up or Down, Arrow keys (macOS) or Ctrl+ Left, Right, Up or Down, Arrow keys (Windows). To view and compare selections as a Set, select Cmd-click/Ctrl+click on the intended images in the Browser.
+- To navigate by Set, choose Select -> Select Next Set or Select -> Previous Set.
+- To clear the Compare image, choose Image -> Clear Compare Variant ot Cmd-Return/Shift+Enter (Mac/Windows).
+
+# Shortcuts
+| Action | Key |
+|---|---|
+| Viewer on/off | G |
+| Browser on/off | Ctrl+B |
+| Loupe tool | P |
+| Focus mask | Q |
+
 # Color spaces
 Capture One works in a very large color space, similar to that captured by camera sensors. A large color space ensures that little clipping of the color data can occur. Clipping is the loss of image information in a region of an image. Clipping appears when one or more color values are larger than the histogram (color space of the output file).
 At the end of the workflow, the RAW data has to be processed to pixel-based image files, in defined color spaces. These spaces are smaller than the internal color space used by Capture One. When processing, some color data will be discarded. That is why it is crucial to perform color corrections and optimizations before processing images in a smaller color space.
@@ -32,14 +60,6 @@ Capture One Pro allows you to proof color space profiles, including CMYK, for ou
 - Select View -> Proof Profile and select the desired profile from the list.
 - Perform final corrections before processing by using a recipe with the desired profile.
 - Alternatively, select the desired ICC profile in a Process Recipe for the permanent display in the Viewer.
-
-# Shortcuts
-| Action | Key |
-|---|---|
-| Viewer on/off | G |
-| Browser on/off | Ctrl+B |
-| Loupe tool | P |
-| Focus mask | Q |
 
 # Tools
 Tool tabs:
@@ -58,24 +78,7 @@ When using the Pan cursor (hand icon) tool, a more convenient option is to open 
 # Clarity Tool
 The Clarity tool can help reduce haze or (a negative value) create a softening effect that is particularly effective when applied to a portrait image to smooth out skin tones.
 
-sliders:
-1. Click and drag the slider to the left or right to set a value
-2. Place the mouse cursor over a slider and use the scroll wheel function to fine-tune the settings
-3. Click inside the value field next to the slider and type the desired number
 
-Adjusting one image or multiple images 
-It is important to ensure that the Edit Selected Variants feature is enabled when you want, for example, to copy adjustments from one image and apply them to other selected images.
-
-When you want to compare an image while adjusting a variant of that image, you must first create a copy and then select that to be displayed in the Viewer. To make a copy before making adjustments, you can either use the Create New Variant or Clone Variant commands. Note that copying variants does not duplicate your source image file.
-
-If you have already made adjustments and want to make incremental changes, use the Clone Variant command. This creates an exact copy of the image, including any adjustments you have already made. When you have made adjustments but you do not have a copy of the original image, use the Create New Variant option instead.
-
-
-    Select the image in the Browser, then choose Image -> Set as Compare Variant. Alternatively, press Shift-Return/Enter (macOS/Windows) or Ctrl-click/Right-click (macOS/Windows) to open the contextual menu and select Set as Compare Variant. The selected image is highlighted with an orange frame and the succeeding image is automatically displayed with it for comparison.
-    Navigate through the other images in the Browser one at a time using the Left, Right, Up or Down, Arrow keys (macOS) or Ctrl+ Left, Right, Up or Down, Arrow keys (Windows), or use the Select Next/Previous (i.e., forward/backward) feature available as an option in the toolbar.
-    To view and compare multiple images, click-and-hold the Shift key while navigating using the Left, Right, Up or Down, Arrow keys (macOS) or Ctrl+ Left, Right, Up or Down, Arrow keys (Windows). To view and compare selections as a Set, select Cmd-click/Ctrl+click on the intended images in the Browser.
-    To navigate by Set, choose Select -> Select Next Set or Select -> Previous Set.
-    To clear the Compare image, choose Image -> Clear Compare Variant ot Cmd-Return/Shift+Enter (Mac/Windows).
 
 When you want to remove all of the adjustments to a variant or multiple variants, you can use Capture One’s global reset option. Alternatively, choose the Global Reset icon in the toolbar.
 
