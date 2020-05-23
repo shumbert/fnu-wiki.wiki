@@ -1,3 +1,10 @@
+# To try
+- https://www.foodnetwork.com/recipes/food-network-kitchen/moroccan-meatball-soup-3721438
+- https://www.foodnetwork.com/recipes/food-network-kitchen/quick-spicy-chili-5458466
+- https://www.youtube.com/watch?v=vWtlRJxYOxQ (ground beef bulgogi)
+- https://www.youtube.com/watch?v=WoOA8SRpK34 (spicy mongolian beef)
+- https://www.youtube.com/watch?v=UzFoThs2Qpw
+
 # Links
 - [Qué buen lomo](https://elcomercio.pe/blog/sobremesa/2014/05/que-buen-lomo-gaston-acurio)
 - [Preparacion Cebiche](https://www.restaurantemasato.es/preparacion-cebiche/)
@@ -5,6 +12,10 @@
 - [Dan Dan Noodles – A Spicy Sichuan Noodle Dish](https://thewoksoflife.com/dan-dan-noodles/)
 - [Boeuf bourguignon](https://www.youtube.com/watch?v=72pXASYZXoQ)
 - [Binging with Babish: Boeuf Bourguignon from Julie & Julia](https://www.youtube.com/watch?v=8DCw_eR_iPA)
+
+# Harissa sauce
+- https://www.youtube.com/watch?v=JIUbNc6gW2Q
+- https://www.youtube.com/watch?v=bbB-eqL9-IM
 
 # Youtube - pro home cooks
 - [15 Mistakes to Avoid When Making Pizza at Home](https://www.youtube.com/watch?v=7UB1saPQe-c)
