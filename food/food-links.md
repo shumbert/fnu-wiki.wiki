@@ -12,6 +12,8 @@
 - [Dan Dan Noodles – A Spicy Sichuan Noodle Dish](https://thewoksoflife.com/dan-dan-noodles/)
 - [Boeuf bourguignon](https://www.youtube.com/watch?v=72pXASYZXoQ)
 - [Binging with Babish: Boeuf Bourguignon from Julie & Julia](https://www.youtube.com/watch?v=8DCw_eR_iPA)
+- [Binging with Babish: Nashville Hot Chicken](https://www.youtube.com/watch?v=FPx7X7k0HuM)
+
 
 # Harissa sauce
 - https://www.youtube.com/watch?v=JIUbNc6gW2Q
