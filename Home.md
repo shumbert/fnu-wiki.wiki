@@ -7,6 +7,9 @@
 # Mandarin
 - [mandarin](mandarin-links)
 
+# Miscellaneous links
+- [links](miscellanous-links)
+
 # Photography
 - [camera](photography-camera)
 - [monitor calibration](photography-monitor-calibration)
