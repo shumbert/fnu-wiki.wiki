@@ -8,7 +8,7 @@
 - [mandarin](mandarin-links)
 
 # Miscellaneous links
-- [links](miscellanous-links)
+- [links](miscellaneous-links)
 
 # Photography
 - [camera](photography-camera)
