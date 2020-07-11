@@ -1,9 +1,8 @@
 # To try
-- https://www.foodnetwork.com/recipes/food-network-kitchen/moroccan-meatball-soup-3721438
 - https://www.foodnetwork.com/recipes/food-network-kitchen/quick-spicy-chili-5458466
-- https://www.youtube.com/watch?v=vWtlRJxYOxQ (ground beef bulgogi)
 - https://www.youtube.com/watch?v=WoOA8SRpK34 (spicy mongolian beef)
 - https://www.youtube.com/watch?v=UzFoThs2Qpw
+- https://www.onceuponachef.com/recipes/chipotle-chicken-quesadillas.html
 
 # Links
 - [Qué buen lomo](https://elcomercio.pe/blog/sobremesa/2014/05/que-buen-lomo-gaston-acurio)
